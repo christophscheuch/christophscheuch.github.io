@@ -45,6 +45,38 @@ Through [Tidy Intelligence](https://www.tidy-intelligence.com/), I audit and imp
 
 ## Research
 
+### Working Papers
+
+::: {.entry}
+[The Construction Premium](https://informeddiscourse.com/paper/the-construction-premium-0k2zz7) [Working Paper · 2026]{.entry-meta}
+
+Scheuch, C. & Voigt, S.
+:::
+
+::: {.entry}
+[Randomness in Large Language Models: What Researchers Need to Know (and Report)](https://doi.org/10.2139/ssrn.7191580) [Working Paper · 2026]{.entry-meta}
+
+Coqueret, G., Llull, J., Oswald, F., Pérignon, C., Scheuch, C., & Vilhuber, L.
+:::
+
+::: {.entry}
+[tidyfinance: Transparent Factor Construction for Empirical Asset Pricing](https://github.com/tidy-finance/paper-factor-construction) [Working paper · 2026]{.entry-meta}
+
+Frey, C., Scheuch, C., Voigt, S., & Weiss, P.
+:::
+
+::: {.entry}
+[Liquidity Management of Mutual Funds](https://doi.org/10.2139/ssrn.3075091) [Working Paper · 2026]{.entry-meta}
+
+Chaderina, M. & Scheuch, C.
+:::
+
+::: {.entry}
+[Perceived Precautionary Savings Motives: Evidence from FinTech](https://doi.org/10.3386/w26817) [NBER Working Paper No. 26817 · 2020]{.entry-meta}
+
+D’Acunto, F., Rauter, T., Scheuch, C., & Weber, M.
+:::
+
 ### Peer-Reviewed
 
 ::: {.entry}
@@ -71,32 +103,6 @@ Scheuch, C., Voigt, S., Weiss, P., & Frey, C.
 [Tidy Finance with R](https://doi.org/10.1201/b23237) [Chapman and Hall/CRC · 2023]{.entry-meta}
 
 Scheuch, C., Voigt, S., & Weiss, P.
-:::
-
-### Working Papers
-
-::: {.entry}
-[tidyfinance: Transparent Factor Construction for Empirical Asset Pricing](https://github.com/tidy-finance/paper-factor-construction) [Working paper · 2026]{.entry-meta}
-
-Frey, C., Scheuch, C., Voigt, S., & Weiss, P.
-:::
-
-::: {.entry}
-[Liquidity Management of Mutual Funds](https://doi.org/10.2139/ssrn.3075091) [Working Paper · 2026]{.entry-meta}
-
-Chaderina, M. & Scheuch, C.
-:::
-
-::: {.entry}
-[Randomness in Large Language Models: What Researchers Need to Know (and Report)](https://doi.org/10.2139/ssrn.7191580) [Working Paper · 2026]{.entry-meta}
-
-Coqueret, G., Llull, J., Oswald, F., Pérignon, C., Scheuch, C., & Vilhuber, L.
-:::
-
-::: {.entry}
-[Perceived Precautionary Savings Motives: Evidence from FinTech](https://doi.org/10.3386/w26817) [NBER Working Paper No. 26817 · 2020]{.entry-meta}
-
-D’Acunto, F., Rauter, T., Scheuch, C., & Weber, M.
 :::
 
 ## Teaching
