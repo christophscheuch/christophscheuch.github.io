@@ -45,6 +45,20 @@ Through [Tidy Intelligence](https://www.tidy-intelligence.com/), I audit and imp
 
 ## Research
 
+### Work in Progress
+
+::: {.entry}
+Premia, Trading Costs, and Construction Choices: The Tidy Finance Factor Library
+
+Frey, C., Scheuch, C., Voigt, S., & Weiss, P.
+:::
+
+::: {.entry}
+Sovereign Margins of Safety: Debt Pricing with Long-Run Capacity and Short-Run Risk Appetite
+
+Stomper, A. & Scheuch C.
+:::
+
 ### Working Papers
 
 ::: {.entry}
@@ -54,15 +68,9 @@ Scheuch, C. & Voigt, S.
 :::
 
 ::: {.entry}
-[Randomness in Large Language Models: What Researchers Need to Know (and Report)](https://doi.org/10.2139/ssrn.7191580) [Working Paper · 2026]{.entry-meta}
+[Randomness in Large Language Models: What Researchers Need to Know (and Report)](https://doi.org/10.2139/ssrn.7191580) [Working Paper· 2026]{.entry-meta}
 
 Coqueret, G., Llull, J., Oswald, F., Pérignon, C., Scheuch, C., & Vilhuber, L.
-:::
-
-::: {.entry}
-[tidyfinance: Transparent Factor Construction for Empirical Asset Pricing](https://github.com/tidy-finance/paper-factor-construction) [Working paper · 2026]{.entry-meta}
-
-Frey, C., Scheuch, C., Voigt, S., & Weiss, P.
 :::
 
 ::: {.entry}
@@ -72,12 +80,18 @@ Chaderina, M. & Scheuch, C.
 :::
 
 ::: {.entry}
-[Perceived Precautionary Savings Motives: Evidence from FinTech](https://doi.org/10.3386/w26817) [NBER Working Paper No. 26817 · 2020]{.entry-meta}
+[Perceived Precautionary Savings Motives: Evidence from FinTech](https://doi.org/10.3386/w26817) [NBER Working Paper · 2020]{.entry-meta}
 
 D’Acunto, F., Rauter, T., Scheuch, C., & Weber, M.
 :::
 
 ### Peer-Reviewed
+
+::: {.entry}
+[tidyfinance: Transparent Factor Construction for Empirical Asset Pricing](https://github.com/tidy-finance/paper-factor-construction) [The R Journal · Forthcoming]{.entry-meta}
+
+Frey, C., Scheuch, C., Voigt, S., & Weiss, P.
+:::
 
 ::: {.entry}
 [The Dark Side of Liquid Bonds in Fire Sales](https://doi.org/10.1287/mnsc.2023.03670) [Management Science · Forthcoming]{.entry-meta}
