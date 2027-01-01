@@ -88,19 +88,19 @@ D’Acunto, F., Rauter, T., Scheuch, C., & Weber, M.
 ### Peer-Reviewed
 
 ::: {.entry}
-[tidyfinance: Transparent Factor Construction for Empirical Asset Pricing](https://github.com/tidy-finance/paper-factor-construction) [The R Journal · Forthcoming]{.entry-meta}
+[tidyfinance: Transparent Factor Construction for Empirical Asset Pricing](https://doi.org/10.32614/RJ-2026-077) [The R Journal · 2026]{.entry-meta}
 
 Frey, C., Scheuch, C., Voigt, S., & Weiss, P.
 :::
 
 ::: {.entry}
-[The Dark Side of Liquid Bonds in Fire Sales](https://doi.org/10.1287/mnsc.2023.03670) [Management Science · Forthcoming]{.entry-meta}
+[The Dark Side of Liquid Bonds in Fire Sales](https://doi.org/10.1287/mnsc.2023.03670) [Management Science · 2026]{.entry-meta}
 
 Chaderina, M., Muermann, A., & Scheuch, C.
 :::
 
 ::: {.entry}
-[Building Trust Takes Time: Limits to Arbitrage for Blockchain-Based Assets](https://doi.org/10.1093/rof/rfae004) [Review of Finance 28(4) · 2024]{.entry-meta}
+[Building Trust Takes Time: Limits to Arbitrage for Blockchain-Based Assets](https://doi.org/10.1093/rof/rfae004) [Review of Finance · 2024]{.entry-meta}
 
 Hautsch, N., Scheuch, C., & Voigt, S.
 :::
