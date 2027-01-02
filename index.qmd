@@ -54,6 +54,12 @@ Frey, C., Scheuch, C., Voigt, S., & Weiss, P.
 :::
 
 ::: {.entry}
+tidyfinance: Transparent Factor Construction for Empirical Asset Pricing in Python
+
+Frey, C., Scheuch, C., Voigt, S., & Weiss, P.
+:::
+
+::: {.entry}
 Sovereign Margins of Safety: Debt Pricing with Long-Run Capacity and Short-Run Risk Appetite
 
 Scheuch C. & Stomper, A.
@@ -130,19 +136,19 @@ Humboldt University of Berlin
 ::: {.entry}
 [Empirical Research in Finance](https://agnes.hu-berlin.de/lupo/rds?state=verpublish&status=init&vmfile=no&publishid=247222&moduleCall=webInfo&publishConfFile=webInfo&publishSubDir=veranstaltung) [Seminar · Every semester]{.entry-meta}
 
-Students apply core financial theory to real-world data with generative AI tools and prepare for their bachelor thesis.
+Undergrads apply financial theory to real-world data using generative AI and prepare for their bachelor thesis.
 :::
 
 ::: {.entry}
 [Bachelor Thesis Seminar in Finance](https://agnes.hu-berlin.de/lupo/rds?state=verpublish&status=init&vmfile=no&moduleCall=webInfo&publishConfFile=webInfo&publishSubDir=veranstaltung&veranstaltung.veranstid=247310) [Seminar · Every semester]{.entry-meta}
 
-How to plan, research, and write a bachelor thesis in finance.
+Undergrads develop the skills to plan, research, and write a bachelor thesis in finance.
 :::
 
 ::: {.entry}
 [Financial Economics for Citizens](https://agnes.hu-berlin.de/lupo/rds?state=verpublish&status=init&vmfile=no&moduleCall=webInfo&publishConfFile=webInfo&publishSubDir=veranstaltung&veranstaltung.veranstid=247220) [Course · Annual]{.entry-meta}
 
-Financial economics from the perspective of a nation's citizens. Students practice collaborating effectively with AI and with each other.
+Undergrads explore financial economics from a citizen’s perspective and collaborate effectively with AI.
 :::
 
 ::: {.entry-label}
@@ -152,7 +158,7 @@ Vienna Graduate School of Finance
 ::: {.entry}
 [Reproducible Research Workflows](https://www.vgsf.ac.at/reproducible-research-workflows-workshop/) [Workshop · Annual]{.entry-meta}
 
-Techniques for reproducible empirical research and efficient collaboration.
+Graduate students develop skills in reproducible empirical research and effective collaboration with AI.
 :::
 
 ### Past
@@ -164,5 +170,5 @@ Barcelona School of Economics
 ::: {.entry .entry-past}
 [Foundations for Reproducible Research](https://bse.eu/summer-school/data-science-finance/tidy-finance-reproducible-research-in-data-science) [Summer school]{.entry-meta}
 
-Reproducible empirical finance research with hands-on coding in Python.
+Graduate students develop skills in reproducible empirical research with Python. 
 :::
